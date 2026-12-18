@@ -145,9 +145,8 @@ _Quentin Colombet_ is a veteran LLVM contributor specializing in compiler backen
 
 
 ## Errata
-
+* Page 4: The sentence phrase "With no further **due**" should be "With no further **ado**".
 * Page 6: Under the heading _Identifying the right version of the tools_, in step 1 the hyperlink on the URL [https://releases.llvm.org/] in the digital formats redirects to [https://www.python.org/downloads/]. Please copy and paste the link [https://releases.llvm.org/] in the browser to navigate to the correct webpage.
-  Also, the sentence phrase "With no further **due**" should be "With no further **ado**".
 * Page 11: In the command `$ git clone https://github.com/llvm/llvm/project.git`, the URL should be `https://github.com/llvm/llvm-project.git`. Therefore, the first line becomes `$ git clone https://github.com/llvm/llvm-project.git`.
 * Page 31: In the command `$ cmake –GNinja -DCMAKE_C_COMPILER=${BUILD_DIR}/bin/clang ${TESTSUITE_DIR}`, `–` should be replaced with `-`. In the command `$ cmake -GNinja -DCMAKE_C_COMPILER=${BUILD_DIR}/bin/clang -C${TESTSUITE_DIR}/cmake/cache/<specificOption>.cmake ${TESTSUITE_DIR}`, `cache` should be replaced with `caches`. Same to `/cmake/cache/O3.cmake`.
 * Page 71: In the description below _Figure 3.4_, the sentence "Because of that, inserting a store in A and **reloading in B** means that the whole dotted region needs to play nicely with this memory location." should be "Because of that, inserting a store in A and **reloading in C** means that the whole dotted region needs to play nicely with this memory location."
@@ -155,13 +154,14 @@ _Quentin Colombet_ is a veteran LLVM contributor specializing in compiler backen
 * Page 75: In the sentence "For this exercise, the linkage type does not matter; you can pick whatever enum value you want – for example, `GlobalValue::CommonLinkage`", `CommonLinkage` is actually the one linkage type that doesn't work for functions. Instead, one can use the `GlobalValue::ExternalLinkage` enum value in this case.
 * Page 80: In the C program in first question under _Quiz_, `res` should be declared as `int res = 0;` after the first line (`int foo(int b) {`) and before the `for` loop. Also, in the following diagram, there should be an additional arrow from the top rectangle going to the bottom most rectangle, so that it reflects the case where the loop is not entered and the function directly returns `res`.
 * Page 86: In the last paragraph first sentence "Using the same code snippet as the previous section, a frontend generates an IR that resembles what is depicted in _Figure 4.2_", the correct image reference is _Figure 4.1_.
+* Page 89: In the second bullet point, in the sentence "To put it simply, idom(`n`) is the last/closet node that dominates `n`.", "**closet**" should be "**closest**".
 * Page 92: In Figure 4.5, the labels on the left side should just be `getOperand(0)` and `getOperand(1)`. In both the lines, `getopenand(0) =>` and `getopenand(n) =>` are to be disregarded.
-* Page 92: In the second bullet point, in the sentence "To put it simply, idom(`n`) is the last/closet node that dominates `n`.", "**closet**" should be "**closest**".
 * Page 106: In _Figure 4.6_, the block at the center labelled as "excluding" should be "exiting".
-* Page 130: In the sentence "You mark an analysis as preserved by calling `AnalysisUsage::setPreserved</*AnalysisPass*/>()`, `AnalysisUsage::setPreserved` should be `AnalysisUsage::addPreserved`.
+* Page 126: In the sentence "You mark an analysis as preserved by calling `AnalysisUsage::setPreserved</*AnalysisPass*/>()`, `AnalysisUsage::setPreserved` should be `AnalysisUsage::addPreserved`.
 * Page 183: There is a typo in the name of the static function to check whether a function is an intrinsic. The proper function is `Function::isTargetIntrinsic` not `Function::isTargetInstrinsic`.
 * Page 209: In the "Value tracking" section there a typo in the number of bits that will be set to zeros for `%a`. The correct value here is two: "the first two least significant bits of `%a` will be zeros".
 * Page 277: "and it is possible to call the TargetMachine::addPassesToEmitPasses method" should be "TargetMachine::addPassesToEmitFile".
+* Page 312: The sentence phrase "With no further **due**" should be "With no further **ado**".
 * Page 361: The term `MCInstrPrinter` should be `MCInstPrinter`.
 * Page 363: Both the instances of the term `XXXInstrPrinter` should be `XXXInstPrinter`.
 * Page 455: In _Table 17.1_, under the **Original code** column on the left side, the line `%vec1 = insertelement <2 x i32> %vec, i32 %a, i32 1` should be `%vec1 = insertelement <2 x i32> %vec, i32 %b, i32 1` (i.e. **%a** should be **%b**).
